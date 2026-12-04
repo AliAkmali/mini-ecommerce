@@ -38,8 +38,8 @@ prevBannerBtn.addEventListener("click", () => {
     const data = await res.json();
     console.log(data);
 
-data?.map((pr) => {
-  sectionEl.innerHTML += `
+    data?.map((pr) => {
+      sectionEl.innerHTML += `
     <div class="bg-[#ffffff] rounded-2xl overflow-hidden shadow-md border border-[#e5e5eb] hover:shadow-xl hover:-translate-y-2 transition-all duration-500">
       <div class="bg-[#f5f5fa] p-5">
         <img 
@@ -63,7 +63,7 @@ data?.map((pr) => {
       </div>
     </div>
   `;
-});
+    });
   } catch (error) {
     console.log(error);
   }
